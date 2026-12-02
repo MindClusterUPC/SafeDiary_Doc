@@ -1,9 +1,7 @@
 # Recomendaciones
 
-Para los siguientes avances de **SafeDiary**, se recomienda priorizar **IAM y Diary** para asegurar el registro, la privacidad y el diario emocional antes de ampliar el directorio profesional, las citas y los pagos.
-
-Se recomienda implementar una arquitectura **Offline-First** para permitir que los usuarios puedan registrar sus emociones y entradas del diario incluso cuando no tengan conexión a internet, sincronizando la información posteriormente. También se debe priorizar la protección de la información mediante autenticación, biometría y mecanismos adecuados de privacidad para la **Private Vault**.
-
-Para el **AssistantAI**, se recomienda mantener su función como herramienta de apoyo reflexivo y no como sustituto de un profesional. Además, su procesamiento debe realizarse de forma segura, evitando exponer información personal innecesaria y contemplando mecanismos de respuesta ante fallos del servicio.
-
-Finalmente, se recomienda continuar con el despliegue progresivo del backend y la implementación de procesos de **CI/CD, pruebas y monitoreo**, permitiendo validar continuamente la estabilidad, seguridad y funcionamiento de SafeDiary durante las siguientes etapas del proyecto.
+1. **Mejorar la primera sesión de uso.** Agregar una guía breve para el diario, el registro de ánimo y las rutinas. En SafeDiary Clinical, ampliar el tamaño de texto y de las zonas táctiles del calendario y señalar el siguiente paso de la cita desde la propuesta hasta el cierre.
+2. **Explicar el control de la información sensible.** Mostrar antes de compartir qué información verá el psicólogo, durante cuánto tiempo y cómo revocar el acceso. Describir en la interfaz el tratamiento efectivo de los datos de voz y de conversación. En Diarito, mantener visible su función de apoyo reflexivo y el acceso a orientación profesional cuando corresponda.
+3. **Medir las hipótesis de Lean UX.** Realizar sesiones sin ayuda del moderador con pacientes y psicólogos. Medir la primera entrada al diario, el retorno durante las semanas siguientes, la conversión de contacto a cita y el tiempo que tarda el psicólogo en consultar el contexto autorizado. Recoger los resultados sin almacenar contenido del diario en las métricas.
+4. **Conservar una prueba de release reproducible.** Usar ambos APK y cuentas de prueba en dos teléfonos. Registrar las versiones y los resultados de reserva, Stripe Sandbox, acceso a videollamada dentro y fuera de horario, cierre de la atención y revocación del consentimiento. Vincular las pruebas con la versión en Firebase y el OpenAPI correspondiente.
+5. **Mantener fiable el diario sin conexión.** Conservar las pruebas de autoguardado y sincronización de Room y añadir escenarios de reconexión, conflicto de versiones y aislamiento al cambiar de cuenta.

@@ -19,6 +19,7 @@
 | Product Backlog (Trello) | https://trello.com/b/Q2UsNz3t/product-backlog |
 | Sprint Backlog 1 (Trello) | https://trello.com/b/UgUM8rrn/sprint-backlog-1 |
 | Sprint Backlog 2 (Trello) | https://trello.com/b/mN57scXQ/mindcluster-sprint-2 |
+| Sprint Backlog 3 (Trello) | [Tablero de cierre](https://trello.com/b/Pc08Qpub/safediary-sprint-backlog-3) (acceso para miembros) |
 | Prototipo del paciente (Figma) | https://www.figma.com/proto/MLDzy0eLPVfy9dQKYsYkKw/safeDiary?node-id=214-4&starting-point-node-id=214%3A4&scaling=scale-down |
 | Prototipo del psicólogo (Figma) | https://www.figma.com/proto/MLDzy0eLPVfy9dQKYsYkKw/safeDiary?node-id=237-3&starting-point-node-id=237%3A3&scaling=scale-down |
 
@@ -36,3 +37,16 @@
 | Entrega | Enlace de exposición |
 | :--- | :--- |
 | TB1 | [Ver exposición del TB1](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202318609_upc_edu_pe/IgA9Kr43jQZbSqsL_bUw4B6xAVTRg0CjEqzkYlzAw4N6f7k?e=qFZmFR) |
+
+## Anexo E. Evidencias del Release Review (TB2)
+
+| Evidencia | Referencia |
+| :--- | :--- |
+| Sprint Backlog 3 | [Tablero de Trello](https://trello.com/b/Pc08Qpub/safediary-sprint-backlog-3) · [Cierre del tablero](../assets/images/chap4/sprint-3/backlog-tablero.jpg) · [Tarjeta completada en el archivo](../assets/images/chap4/sprint-3/backlog-tablero-continuacion.jpg) · [Detalle de la tarjeta T3-12](../assets/images/chap4/sprint-3/backlog-detalle.jpg) |
+| Colaboración en GitHub | [Pulse de Android](../assets/images/chap4/sprint-3/github-pulse-android.jpg) · [Pulse de Flutter](../assets/images/chap4/sprint-3/github-pulse-flutter.png) |
+| Versiones del release | [Android v0.4.0](https://github.com/MindClusterUPC/SafeDiary-Android/tree/v0.4.0) · [SafeDiary Clinical v1.0.0](https://github.com/MindClusterUPC/SafeDiary_Flutter/tree/v1.0.0) · [Backend v0.5.0](https://github.com/MindClusterUPC/safediary-platform/tree/v0.5.0) |
+| Ejecución de SafeDiary Clinical | [Selector de hora](../assets/images/chap4/sprint-3/clinical-propuesta.png) · [Detalle de cita futura](../assets/images/chap4/sprint-3/clinical-cita-futura.png) |
+| Validación con usuarios | [Entrevistas y evaluación heurística](40-chap-4.md#43-validation-interviews). Las grabaciones identificadas en el informe figuran en el Anexo C. |
+| Videos publicados en la landing | [About-the-Product](https://mindclusterupc.github.io/SafeDiary_Landing_Page/#about-product) · [About-the-Team](https://mindclusterupc.github.io/SafeDiary_Landing_Page/#about-team) |
+
+El enlace privado a la exposición del TB2 queda por incorporar en el Anexo D.
