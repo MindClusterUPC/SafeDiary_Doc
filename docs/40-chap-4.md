@@ -687,6 +687,204 @@ Durante el Sprint 2 se registraron avances en el backend, el cliente Android del
 
 En el cliente profesional, Kamil Diaz implementó la aplicación inicial, separó los módulos de Agenda, Pacientes y Pagos, incorporó pruebas de aislamiento y ajustó las acciones del chat con el teclado. La integración reutiliza los contratos del backend del equipo y mantiene separados los datos personales del paciente y las tareas clínicas. Los límites de cobros, consentimiento y verificación se documentan junto a las funciones para distinguir el incremento entregado de las capacidades aún pendientes.
 
+### 4.2.3. Sprint 3
+
+El Sprint 3 corresponde al **Release Review (TB2)**. El corte de evidencia del 2 de diciembre de 2026 consolida el reparto del equipo, el Product Backlog, el código versionado y los registros de prueba disponibles.
+
+#### 4.2.3.1. Sprint Planning 3
+
+| Campo | Valor |
+|---|---|
+| Sprint | Sprint 3 – Release Review (TB2) |
+| Fecha de la reunión | 29/11/2026 |
+| Hora | 18:00 (hora referencial, UTC−5) |
+| Ubicación | Sin registro disponible. |
+| Preparación | Andrés Torres figura como responsable de Sprint Planning 3 y del tablero en el reparto del equipo. |
+| Asistentes | La asistencia a la reunión está pendiente de confirmación. El reparto identifica a Kamil Diaz, Andrés Torres, Marcelo Cuadros, Juan Wang y Santiago Vargas. |
+| Sprint 2 Review Summary | El Sprint 2 cerró 43 de 62 SP. Integró diario, directorio, coordinación y rutinas, e incorporó SafeDiary Clinical. Quedaron parciales el registro de ánimo, Diarito por voz y el checkout móvil. El desbloqueo biométrico pasó al Sprint 3. |
+| Sprint 2 Retrospective Summary | El acta de retrospectiva está pendiente de incorporar. Los resultados del Sprint 2 muestran que la simulación local permitió probar la coordinación de citas. Para el release se propone conservar esa prueba y verificar también Stripe Sandbox, Render y ambas apps en teléfonos físicos. |
+| Sprint Goal | **Nuestro foco es** que el paciente pueda pasar de la coordinación a una atención remota completada, con acceso al contexto emocional bajo su control. **Creemos que esto permitirá** al paciente reservar, pagar y atenderse con claridad, y al psicólogo gestionar la cita y cerrarla desde su app. **Lo confirmaremos cuando** una pareja de usuarios de prueba complete el recorrido con los APK finales en dos teléfonos y el equipo registre los resultados del rechazo o reintento de pago, del acceso fuera de horario y de la revocación del consentimiento. |
+| Sprint 3 Velocity | Sin estimación de capacidad registrada para el Sprint 3. La referencia observada del Sprint 2 es de 43 SP. |
+| Sum of Story Points | **96 SP** en las 22 historias y tareas técnicas vinculadas al tablero. Se usan los valores completos del Product Backlog para la trazabilidad. Las historias retomadas conservan su estimación original. |
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+La matriz identifica el liderazgo de cada frente (`L`) según el reparto del Sprint 3. Las colaboraciones (`C`) reflejan tareas compartidas o dependencias que requieren validación entre frentes. Los aportes de implementación se detallan en la tabla de commits.
+
+| Integrante | GitHub | Sesión y release | Agenda y coordinación | Pagos e ingresos | Diario, voz y consentimiento | Bienestar y validación |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| Diaz Martinez, Alexther Kamil | `kamil-tron` | L | C | — | — | — |
+| Torres Lavandera, Andrés Rodrigo | `AndresTorres202312557` | C | L | C | — | — |
+| Cuadros Villanueva, Marcelo Fabio | `Marcelo-alt-lab` | — | C | L | — | — |
+| Wang Chen, Juan Sung Jau | `jwd3t` | C | C | — | L | — |
+| Vargas Alarcón, Santiago Enrique | `SanVargasAl` | — | C | — | — | L |
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El Sprint Backlog 3 se cerró con **20 de 20 tareas en Done**. El alcance abarca la atención en ambos clientes, las historias retomadas del Sprint 2, la verificación de pagos y de privacidad, y la preparación de evidencias de entrega. Las horas indican la estimación original de cada tarea.
+
+En el [Sprint Backlog 3 en Trello](https://trello.com/b/Pc08Qpub/safediary-sprint-backlog-3) se verificaron **19 tarjetas completadas en la lista Hecho** y **1 tarjeta completada en el archivo**, correspondiente a `T3-02`. Las listas Pendiente, En proceso y Por revisar quedaron vacías. El tablero tiene visibilidad privada.
+
+**Vista general del tablero**
+
+![Trello al cierre del Sprint 3 con 19 tarjetas en Hecho y las otras listas vacías](../assets/images/chap4/sprint-3/backlog-tablero.jpg)
+
+**Tarjeta completada en el archivo**
+
+![Elementos archivados de Trello con la tarjeta T3-02 de desbloqueo biométrico completada](../assets/images/chap4/sprint-3/backlog-tablero-continuacion.jpg)
+
+**Detalle de la tarjeta T3-12**
+
+![Tarjeta de Trello T3-12 completada en la lista Hecho con responsable, estimación e historias US-038 y US-044](../assets/images/chap4/sprint-3/backlog-detalle.jpg)
+
+##### Historias y tareas técnicas vinculadas
+
+| ID | Título del Product Backlog | SP |
+|---|---|---:|
+| US-015 | Desbloqueo biométrico | 3 |
+| US-008 | Registro de entrada de diario | 3 |
+| US-010 | Registro rápido del estado emocional | 3 |
+| US-011 | Reflexión guiada por voz con IA | 8 |
+| US-043 | Gestión de solicitudes y agenda profesional | 5 |
+| US-049 | Aceptación del horario propuesto | 3 |
+| US-014 | Reserva temporal del horario acordado | 5 |
+| US-037 | Pago seguro de una sesión | 8 |
+| US-009 | Consentimiento para compartir historial | 5 |
+| US-023 | Revocación del acceso al historial | 5 |
+| US-038 | Acceso a la videollamada programada | 5 |
+| US-044 | Gestión de la atención profesional | 5 |
+| US-045 | Consulta del resumen emocional autorizado | 5 |
+| US-046 | Consulta del alcance del consentimiento | 3 |
+| US-050 | Cancelación de reserva o cita y liberación del horario | 5 |
+| US-047 | Consulta de pagos e ingresos profesionales | 3 |
+| US-052 | Registro del método de retiro | 3 |
+| US-053 | Solicitud y seguimiento de retiro | 5 |
+| US-051 | Suscripción al plan Premium | 5 |
+| TS-008 | Despliegue, observabilidad y recuperación segura | 5 |
+| US-007 | Gestión de rutinas de autocuidado | 2 |
+| US-030 | Ejercicios rápidos de regulación | 2 |
+
+La asignación de prioridad 3 en el Product Backlog incluye historias adicionales, como reputación y reseñas (`US-039`, `US-042`, `US-055` a `US-057`) y funciones avanzadas del diario. Las 20 tarjetas reflejan el reparto y las evidencias revisadas. Las demás historias requieren confirmar su cobertura antes del cierre de la entrega.
+
+##### Engineering Tasks
+
+| Historia / TS | Task ID | Título | Descripción | Estimación (h) | Responsable | Estado |
+|---|---|---|---|---:|---|---|
+| US-010 | T3-01 | Persistir el registro de ánimo | Guardar el check-in en el backend y comprobar que reaparece tras cerrar y reabrir la app. | 6 | Santiago | Done |
+| US-015 | T3-02 | Completar el acceso biométrico | Integrar el desbloqueo en Android y verificar la alternativa con contraseña. | 6 | Andrés | Done |
+| US-053 | T3-03 | Verificar solicitud y estado del retiro | Demostrar el flujo disponible con Stripe Connect y registrar sus límites. | 6 | Marcelo | Done |
+| TS-008 | T3-04 | Distribuir y verificar los APK finales | Confirmar las dos versiones en Firebase e instalarlas con cuentas de prueba. | 4 | Kamil | Done |
+| — | T3-05 | Preparar los entregables del TB2 | Cerrar la presentación, el video de exposición y el reporte de participación según el reparto. | 6 | Marcelo / Kamil | Done |
+| — | T3-06 | Sustentar el aprendizaje autónomo | Documentar la tecnología elegida, alternativas, integración y fuentes técnicas. | 4 | Juan | Done |
+| US-047, US-052 | T3-07 | Ingresos y método de retiro | Revisar qué información muestra la vista profesional y qué devuelve Stripe Connect. | 6 | Marcelo | Done |
+| — | T3-08 | Completar la validación con usuarios | Registrar al menos un paciente y dos psicólogos adicionales y consolidar videos y hallazgos. | 8 | Santiago | Done |
+| TS-008 | T3-09 | Verificar el backend público | Comprobar la versión en Render, Swagger y una prueba de humo sobre el candidato final. | 4 | Kamil / Andrés | Done |
+| US-007, US-030 | T3-10 | Revalidar rutinas y ejercicios SOS | Comprobar que el avance de rutinas y del ejercicio se conserva al reabrir Android. | 4 | Santiago | Done |
+| US-043, US-049, US-014, US-050 | T3-11 | Probar agenda, reserva y cancelación | Verificar conflicto, vencimiento y liberación de horario en ambas apps. | 6 | Andrés / Santiago | Done |
+| US-038, US-044 | T3-12 | Probar videollamada y cierre en dos teléfonos | Comprobar acceso dentro y fuera de la ventana y cierre por el psicólogo. | 6 | Kamil | Done |
+| US-037, US-051 | T3-13 | Verificar pagos y suscripción | Probar en Stripe Sandbox el pago aprobado, rechazado y reintento, y revisar la cancelación del plan. | 6 | Marcelo / Andrés | Done |
+| US-009, US-023, US-045, US-046 | T3-14 | Verificar acceso clínico y revocación | Probar acceso al contexto compartido con permiso vigente y bloqueo tras revocarlo. | 6 | Juan | Done |
+| US-011 | T3-15 | Integrar voz en vivo en Diarito | Incorporar dictado, conversación por voz y pruebas del coordinador y del texto para síntesis. | 8 | Juan | Done |
+| US-008 | T3-16 | Corregir duplicados del diario | Evitar notas duplicadas durante el autoguardado y la sincronización. | 4 | Juan | Done |
+| US-043, US-049 | T3-17 | Mejorar la selección de horarios | Permitir propuestas con precisión de minutos y mejorar la vista de disponibilidad. | 6 | Kamil / Juan | Done |
+| US-037 | T3-18 | Integrar el checkout de la cita | Conectar el pago de una reserva en Android y confirmar el cobro en el backend. | 8 | Andrés / Marcelo | Done |
+| TS-008 | T3-19 | Versionar los candidatos del TB2 | Dejar en Git las etiquetas de Android v0.4.0, Clinical v1.0.0 y backend v0.5.0. | 4 | Juan | Done |
+| — | T3-20 | Publicar los videos en la landing | Incorporar los dos reproductores y actualizar el video About-the-Product en GitHub Pages. | 4 | Kamil | Done |
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+Los cambios versionados incorporan voz en vivo y controles de memoria en Android, acceso clínico autorizado en Flutter y backend, y checkout para las citas reservadas. También se actualizaron los videos de la landing. La selección de horarios con precisión de minutos del cliente Flutter se revisó en una rama local de desarrollo.
+
+| Repositorio | Referencia | Commit | Cambio | Fecha |
+|---|---|---|---|---|
+| SafeDiary-Android | `v0.4.0` | [`f5e97c2`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/f5e97c2) | Integra Stripe Checkout después de que el paciente acepta la propuesta. | 13/11/2026 |
+| SafeDiary-Android | `v0.4.0` | [`a677f2a`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/a677f2a), [`2f93ee9`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/2f93ee9) | Configura el método de pago y contempla errores. Incorpora selección y cancelación del plan Premium. | 13/11/2026 |
+| safediary-platform | `v0.5.0` | [`c85fdbe`](https://github.com/MindClusterUPC/safediary-platform/commit/c85fdbe), [`9bf257b`](https://github.com/MindClusterUPC/safediary-platform/commit/9bf257b) | Confirma citas tras cobrar con Stripe y fija la moneda para configurar la tarjeta. | 13/11/2026 |
+| safediary-platform | `v0.5.0` | [`6284351`](https://github.com/MindClusterUPC/safediary-platform/commit/6284351) | Admite propuestas que comienzan en el minuto siguiente. | 13/11/2026 |
+| SafeDiary_Flutter | Rama local de agenda | `6aedf48` | Permite proponer horas con precisión de minutos. | 13/11/2026 |
+| SafeDiary-Android | `v0.4.0` | [`599e604`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/599e604), [`3415cec`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/3415cec) | Añade el dictado y diálogo por voz. Corrige notas duplicadas al autoguardar y sincronizar. | 29/11/2026 |
+| SafeDiary-Android | `v0.4.0` | [`5a9795e`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/5a9795e) | Añade controles de memoria y de compartición con el psicólogo. | 29/11/2026 |
+| safediary-platform | `v0.5.0` | [`3c41421`](https://github.com/MindClusterUPC/safediary-platform/commit/3c41421) | Versiona la API de memoria y añade el acceso al contexto clínico sujeto a consentimiento vigente. | 29/11/2026 |
+| SafeDiary_Flutter | `v1.0.0` | [`3584dfa`](https://github.com/MindClusterUPC/SafeDiary_Flutter/commit/3584dfa), [`608f682`](https://github.com/MindClusterUPC/SafeDiary_Flutter/commit/608f682) | Mejora la incorporación del psicólogo y el acceso a disponibilidad. Añade la vista de contexto autorizado. | 29/11/2026 |
+| SafeDiary_Landing_Page | `main` | [`da4038a`](https://github.com/MindClusterUPC/SafeDiary_Landing_Page/commit/da4038a), [`4a55c73`](https://github.com/MindClusterUPC/SafeDiary_Landing_Page/commit/4a55c73) | Publica ambos reproductores y actualiza el video de producto. | 24/11/2026 |
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+La evidencia disponible combina registros de ejecuciones locales y pruebas incorporadas al código del release. Los resultados numéricos de la tabla corresponden a las ejecuciones locales identificadas en cada fila.
+
+| Repositorio | Casos o archivos | Historias | Evidencia |
+|---|---|---|---|
+| SafeDiary_Flutter | `scheduling_workflow_test.dart` y `clinical_ui_test.dart` | US-043, US-049 | `proposal-date-tests.log` registra **24 aprobadas** en la rama local. Incluye selección de minutos, solapamientos y visibilidad del compositor. Commit local `6aedf48`. |
+| safediary-platform | `CareSchedulingApiIntegrationTest`, `DevelopmentBookingApiTest` y `AppointmentTest` | US-038, US-044, US-050 | La ejecución dirigida del 09/11 registra **14 aprobadas**. La ejecución completa anterior del mismo día registró un fallo en integración. La repetición dirigida pasó. La tabla registra ambos resultados de esa versión de desarrollo. |
+| SafeDiary-Android | `LiveVoiceSessionCoordinatorTest` y `SpeechTextSanitizerTest` | US-011 | [`d5f7a69`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/d5f7a69) incorpora los casos de coordinación de voz y preparación del texto para síntesis. Sin resultado de ejecución del candidato final disponible. |
+| safediary-platform / SafeDiary_Flutter | `AssistantMemoryServiceTest`, `PatientClinicalContextServiceTest` y `clinical_ui_test.dart` | US-009, US-023, US-045, US-046 | [`3c41421`](https://github.com/MindClusterUPC/safediary-platform/commit/3c41421) y [`608f682`](https://github.com/MindClusterUPC/SafeDiary_Flutter/commit/608f682) añaden pruebas del servicio y de la interfaz. La tarjeta `T3-14` recoge el escenario de revocación de extremo a extremo en el cierre de Trello. |
+
+La prueba de aceptación del release contempla dos teléfonos con cuentas ficticias. El paciente acepta una propuesta y prueba un pago rechazado y un reintento aprobado en Stripe Sandbox. Antes de habilitarse la ventana, ambos clientes deben mostrar la restricción. En horario, los participantes acceden a la sesión, el psicólogo la cierra y ambos comprueban el resultado. Para consentimiento se registra un acceso permitido, se revoca el permiso desde Android y se comprueba que el nuevo acceso queda bloqueado desde Flutter.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+La ejecución local de SafeDiary Clinical muestra el selector de hora de la propuesta y el detalle de una cita futura de prueba. En la segunda pantalla, la aplicación informa cuándo se habilita la entrada y mantiene deshabilitado el cierre. Las capturas corresponden al entorno de desarrollo del cliente profesional.
+
+<p>
+<img src="../assets/images/chap4/sprint-3/clinical-propuesta.png" width="240" alt="Selector de hora y minutos en la propuesta de SafeDiary Clinical">
+<img src="../assets/images/chap4/sprint-3/clinical-cita-futura.png" width="240" alt="Cita de prueba futura con entrada a videollamada y cierre deshabilitados">
+</p>
+
+La tarjeta `T3-12` registra el cierre de la tarea de videollamada en dos teléfonos. Las imágenes de esta sección muestran el selector de horario y la restricción de entrada para una cita futura.
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+El contrato se revisó en los controladores del backend. Para las solicitudes autenticadas se utiliza un token de una cuenta de prueba. Los valores de ejemplo ilustran la sintaxis de las llamadas. Las rutas y sus ejemplos se documentaron a partir del código de la API.
+
+| Historia | Método y ruta | Parámetros de ejemplo | Respuesta esperada |
+|---|---|---|---|
+| US-038 | `GET /api/v1/appointments/{appointmentId}/session` | `appointmentId=31` | Estado de la sesión y su ventana de acceso. |
+| US-038 | `POST /api/v1/appointments/{appointmentId}/session/access` | `appointmentId=31` | Datos para entrar a la sesión cuando el participante está autorizado y dentro de la ventana. |
+| US-044 | `POST /api/v1/appointments/{appointmentId}/session/closure` | `appointmentId=31` y `{"outcome": "COMPLETED"}` en el cuerpo | Sesión actualizada con el resultado registrado por el psicólogo. |
+| US-050 | `POST /api/v1/appointments/{id}/cancellation` | `id=31` y datos de cancelación | Cita cancelada y liberación del horario según su estado. |
+| US-037 | `POST /api/v1/payments/methods/setup` | Cuenta autenticada y URLs opcionales `successUrl` y `cancelUrl` | Sesión de Stripe Checkout para registrar un método de pago. |
+| US-009, US-023, US-046 | `GET /api/v1/clinicians/{clinicianId}/sharing` y `PUT /api/v1/clinicians/{clinicianId}/sharing` | `clinicianId=12` y, al actualizar, `{"shared": false}` | Estado actual del permiso para ese profesional o estado actualizado después de revocarlo. |
+| US-045 | `GET /api/v1/patients/{patientAccountId}/authorized-context` | `patientAccountId=21` | Vista clínica con el contexto autorizado. Sin permiso vigente debe bloquearse el acceso. |
+| US-011 | `GET /api/v1/assistant/memories` y `PATCH /api/v1/assistant/memories/settings` | Cuenta autenticada y, al actualizar, `{"memoryEnabled": false}` | Preferencia de memoria de la cuenta y los datos que puede gestionar. |
+
+[Swagger UI público](https://safediary-platform.onrender.com/swagger-ui/index.html) · [Código del backend v0.5.0](https://github.com/MindClusterUPC/safediary-platform/tree/v0.5.0) · [Cambios de acceso clínico y memoria](https://github.com/MindClusterUPC/safediary-platform/commit/3c41421).
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+| Componente | Versión o referencia | Evidencia y estado |
+|---|---|---|
+| Landing Page | `main`, [`4a55c73`](https://github.com/MindClusterUPC/SafeDiary_Landing_Page/commit/4a55c73) | [GitHub Pages](https://mindclusterupc.github.io/SafeDiary_Landing_Page/) y los dos MP4 respondieron HTTP 200 en la revisión. |
+| Backend | [`v0.5.0`](https://github.com/MindClusterUPC/safediary-platform/tree/v0.5.0) | Etiqueta comprobada en Git. La consulta pública a Render y OpenAPI del 02/12 agotó el tiempo de espera. El cierre de la revisión figura en `T3-09`. |
+| SafeDiary Android | [`v0.4.0`](https://github.com/MindClusterUPC/SafeDiary-Android/tree/v0.4.0) | Etiqueta comprobada en Git. La evidencia de publicación en Firebase disponible en 4.2.2.8 corresponde al Sprint 2. El cierre de la distribución está registrado en `T3-04`. |
+| SafeDiary Clinical | [`v1.0.0`](https://github.com/MindClusterUPC/SafeDiary_Flutter/tree/v1.0.0) | Etiqueta comprobada en Git. El build de depuración de la rama local de agenda fue exitoso. El cierre de la distribución está registrado en `T3-04`. |
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+El reparto concentra la revisión del recorrido clínico en Kamil y Andrés y asigna a Marcelo la verificación de los cobros. En Git, el checkout de Andrés en Android y la confirmación de cobro en el backend se complementan con los ajustes de tarjeta y suscripción de Marcelo. Los cambios de Juan en Android, backend y Flutter conectan los controles del paciente con la vista clínica autorizada.
+
+| Integrante | Aporte o responsabilidad en este corte | Evidencia |
+|---|---|---|
+| Kamil Diaz | Ajustes de agenda, publicación de videos, objetivos SMART e integración de evidencia de la demo. | [`6284351`](https://github.com/MindClusterUPC/safediary-platform/commit/6284351), [`4a55c73`](https://github.com/MindClusterUPC/SafeDiary_Landing_Page/commit/4a55c73), [`1dd8b78`](https://github.com/MindClusterUPC/SafeDiary_Doc/commit/1dd8b78). La revisión de la demo física se registra en el cierre de `T3-12`. |
+| Andrés Torres | Integración de reserva y confirmación del checkout entre app y API. Planificación y agenda en el reparto. | [`f5e97c2`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/f5e97c2) y [`c85fdbe`](https://github.com/MindClusterUPC/safediary-platform/commit/c85fdbe). |
+| Marcelo Cuadros | Métodos de pago, ajustes de checkout y suscripción. Validación de Stripe Connect y coordinación de la exposición según el reparto. | [`a677f2a`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/a677f2a), [`2f93ee9`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/2f93ee9) y [`9bf257b`](https://github.com/MindClusterUPC/safediary-platform/commit/9bf257b). |
+| Juan Wang | Voz de Diarito, corrección del diario, memoria, acceso clínico autorizado y preparación de versiones. | [`599e604`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/599e604), [`3c41421`](https://github.com/MindClusterUPC/safediary-platform/commit/3c41421) y [`608f682`](https://github.com/MindClusterUPC/SafeDiary_Flutter/commit/608f682). |
+| Santiago Vargas | Registro de ánimo, rutinas, calendario y cierre del proceso de validación según el reparto. | La sección 4.3 registra tres entrevistas de la entrega anterior. El cierre de las tareas de ánimo y validación se registra en `T3-01` y `T3-08`. |
+
+La vista mensual de [GitHub Pulse de SafeDiary-Android](https://github.com/MindClusterUPC/SafeDiary-Android/pulse) abarca del 2 de noviembre al 2 de diciembre de 2026. Registra **50 commits sin fusiones de cinco autores** y **cinco pull requests integrados**. El intervalo mensual incluye trabajo anterior al Sprint 3 y sirve como contexto. Los aportes del sprint se sustentan con los commits de la tabla.
+
+![GitHub Pulse de SafeDiary-Android con el resumen mensual de actividad y el gráfico de autores](../assets/images/chap4/sprint-3/github-pulse-android.jpg)
+
+##### SafeDiary Clinical (Flutter)
+
+La vista mensual de [GitHub Pulse de SafeDiary_Flutter](https://github.com/MindClusterUPC/SafeDiary_Flutter/pulse) abarca del 2 de noviembre al 2 de diciembre de 2026. Registra **dos autores, 12 commits en `main` y 15 en todas las ramas**, excluidas las fusiones. El gráfico muestra 11 y 4 contribuciones. Pulse registra cero pull requests y cero issues activos en ese intervalo. El período mensual incluye actividad previa al Sprint 3.
+
+![GitHub Pulse de SafeDiary Flutter del 2 de noviembre al 2 de diciembre de 2026, con dos autores y 15 commits en todas las ramas](../assets/images/chap4/sprint-3/github-pulse-flutter.png)
+
+| Integrante | Aporte al Sprint 3 | Evidencia |
+|---|---|---|
+| Kamil Diaz | Ajustó la selección de horarios con precisión de minutos en la rama local de agenda. La evidencia local incluye casos de selección, solapamiento y disponibilidad. | Commit `6aedf48` y 24 pruebas aprobadas en la sección 4.2.3.5. |
+| Juan Wang | Integró la incorporación del psicólogo en cuatro pasos, mejoró el acceso a disponibilidad y añadió la vista clínica con consentimiento. Corrigió la pérdida de estado del asistente y preparó la versión `v1.0.0`. | [Historial de Flutter](https://github.com/MindClusterUPC/SafeDiary_Flutter/commits/main/), commits `3584dfa`, `e578283`, `608f682` y `240edce`. |
+
 ## 4.3. Validation Interviews
 
 ### 4.3.1. Diseño de Entrevistas
@@ -787,7 +985,7 @@ Cada entrevista se registra con la siguiente ficha. Las entrevistas se realizan 
 2. Pasarela de pago y cobro directo con tarjeta dentro de la aplicación móvil.
 3. Videollamada clínica bidireccional integrada.
 
-Los hallazgos observados durante las sesiones de validación fueron analizados y ponderados bajo la escala de severidad reglamentaria del Anexo E:
+Los hallazgos observados durante las sesiones de validación fueron analizados y ponderados bajo la escala de severidad del Anexo E del enunciado del curso.
 * **Nivel 1 (Problema superficial):** De baja frecuencia o fácilmente superable; no requiere atención inmediata.
 * **Nivel 2 (Problema menor):** Causa ligera duda o fricción; prioridad baja para resolver de cara al siguiente release.
 * **Nivel 3 (Problema mayor):** Causa confusión significativa o desconfianza; debe asignársele alta prioridad.
