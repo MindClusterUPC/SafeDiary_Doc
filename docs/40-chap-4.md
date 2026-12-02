@@ -812,6 +812,10 @@ Los cambios versionados incorporan voz en vivo y controles de memoria en Android
 
 La evidencia disponible combina registros de ejecuciones locales y pruebas incorporadas al código del release. Los resultados numéricos de la tabla corresponden a las ejecuciones locales identificadas en cada fila.
 
+Mahmud et al. (2025) documentaron brechas en la adopción de pruebas automatizadas y en la cobertura de código y API en proyectos Android. La estrategia de SafeDiary combina pruebas unitarias del cliente móvil, pruebas de integración de los servicios y pruebas de widgets de Flutter. Las pruebas de integración de SafeDiary Clinical se ejecutan con las herramientas de Flutter para recorrer la aplicación en Android (Flutter, 2026).
+
+Liu et al. (2025) mostraron que las secuencias de creación, lectura, actualización y eliminación pueden revelar errores de datos que pasan inadvertidos al probar cada operación por separado. Ese riesgo es relevante en el diario de SafeDiary, que usa Room como fuente de datos local y sincroniza con el servidor, conforme al patrón de almacenamiento sin conexión descrito por Android Developers (2026). El commit `3415cec` documenta una corrección del Sprint 3 para evitar duplicados entre el autoguardado y la sincronización del diario.
+
 | Repositorio | Casos o archivos | Historias | Evidencia |
 |---|---|---|---|
 | SafeDiary_Flutter | `scheduling_workflow_test.dart` y `clinical_ui_test.dart` | US-043, US-049 | `proposal-date-tests.log` registra **24 aprobadas** en la rama local. Incluye selección de minutos, solapamientos y visibilidad del compositor. Commit local `6aedf48`. |

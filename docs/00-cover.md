@@ -98,6 +98,8 @@ Proyecto
 | 0.2.5 | 13/11/2026 | Kamil Diaz | Incorporación de SafeDiary Clinical al Sprint 2 con alcance, incrementos, commits, contratos, capturas y verificación de 15 pruebas Flutter aprobadas. |
 | 0.2.6 | 13/11/2026 | Juan Wang | Actualizar la evidencia de despliegue (4.2.2.8): publicación de las apps de paciente (`v0.3.1`) y SafeDiary Clinical (`v0.1.0`) en Firebase App Distribution contra el backend de producción |
 | 0.2.7 | 13/11/2026 | Juan Wang | Registro de la entrevista de validación a Josué Castro (psicólogo) y sus hallazgos en la evaluación heurística (4.3.2 y 4.3.3); actualización de los aportes AV2 del Student Outcome en un lenguaje más claro y separación por entrega (AV1, TB1, AV2) en acciones y conclusiones. |
+| 0.3.0 | 02/12/2026 | Kamil Diaz | Documentar el Sprint 3 y el cierre de su tablero. Incorporar las evidencias de Android y Flutter, los aportes del Student Outcome, las conclusiones, recomendaciones y anexos del TB2. Preparar la exportación del informe consolidado. |
+| 0.3.1 | 02/12/2026 | MindCluster | Incorporar cuatro artículos académicos Q1 con citas en los capítulos I y IV. Actualizar la bibliografía y añadir el análisis de colaboración del repositorio del informe para el TB2. |
 
 # Project Report Collaboration Insights
 
@@ -157,6 +159,21 @@ Durante el AV2 (Sprint 2) el equipo consolidó la implementación de los flujos 
 ### Entrega AV2 y aplicación profesional Flutter
 
 En la actualización del Sprint 2 se incorpora el quinto repositorio de la solución, [SafeDiary_Flutter](https://github.com/MindClusterUPC/SafeDiary_Flutter), para la aplicación de psicólogos. Kamil Diaz documenta sus módulos de Agenda, Pacientes y Pagos, la ficha profesional, los contratos del backend y los límites de privacidad y cobros. La sección 4.2.2 incluye los commits de implementación del 9 al 12 de noviembre, cinco capturas del entorno de prueba y la ejecución del 13 de noviembre con 15 pruebas Flutter aprobadas. Las aplicaciones del paciente y del profesional se describen como clientes separados del mismo backend.
+
+### Entrega TB2 – Release Review
+
+El [Pulse de SafeDiary_Doc](https://github.com/MindClusterUPC/SafeDiary_Doc/pulse) registra **24 commits sin fusiones de cuatro autores** en `main` del 2 de noviembre al 2 de diciembre de 2026. El gráfico atribuye 11 a Juan Wang, 9 a Kamil Diaz, 3 a Santiago Vargas y 1 a Marcelo Cuadros. El intervalo mensual incluye actividad previa a la entrega final. Los cuatro commits de cierre del 2 de diciembre documentan el cierre del TB2 en el repositorio del informe.
+
+![GitHub Pulse del repositorio SafeDiary_Doc con 24 commits de cuatro autores entre el 2 de noviembre y el 2 de diciembre de 2026](../assets/images/insights/report-tb2-pulse.jpg)
+
+| Commit del informe | Aporte al TB2 |
+|---|---|
+| [`161e744`](https://github.com/MindClusterUPC/SafeDiary_Doc/commit/161e744) | Añade el Sprint 3, el cierre del tablero de Trello y las evidencias de desarrollo, pruebas y colaboración. |
+| [`5227211`](https://github.com/MindClusterUPC/SafeDiary_Doc/commit/5227211) | Incorpora al Student Outcome los aportes individuales y las conclusiones grupales de la entrega. |
+| [`4af0c42`](https://github.com/MindClusterUPC/SafeDiary_Doc/commit/4af0c42) | Actualiza conclusiones, recomendaciones y anexos del release. |
+| [`eeb1de5`](https://github.com/MindClusterUPC/SafeDiary_Doc/commit/eeb1de5) | Añade la generación del informe consolidado del TB2. |
+
+Las contribuciones de implementación y validación por integrante están en [Team Collaboration Insights del Sprint 3](40-chap-4.md#4239-team-collaboration-insights-during-sprint). Esa sección incluye la evidencia de los repositorios de las aplicaciones, el backend y la landing.
 
 # Tabla de contenidos
 

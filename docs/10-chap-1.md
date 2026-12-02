@@ -49,6 +49,10 @@ La salud mental forma parte del bienestar general y permite que las personas afr
 
 En este contexto, las herramientas digitales pueden servir como un primer punto de contacto de bajo umbral para el autoconocimiento y la orientación hacia servicios de apoyo. No obstante, una aplicación de bienestar emocional debe diferenciar claramente el acompañamiento automatizado de la atención clínica: el análisis de inteligencia artificial puede ayudar a organizar y reflejar lo que el usuario expresa, pero no debe presentarse como diagnóstico ni sustituir a un profesional.
 
+En un ensayo con jóvenes adultos, quienes usaron la aplicación registraron con frecuencia su estado emocional y escribieron en un diario de gratitud. El efecto observado sobre la resiliencia fue pequeño (Oh et al., 2026). Estos hallazgos respaldan la decisión de que SafeDiary ofrezca un registro de ánimo breve junto al diario privado y de que se evalúe su uso a lo largo del tiempo.
+
+Tong et al. (2025) observaron mejoras de corto plazo en autocuidado y bienestar con chatbots temáticos basados en reglas. Las diferencias frente al grupo de control dejaron de ser significativas al mes. Para SafeDiary, el estudio aporta un antecedente para tratar las interacciones con Diarito como apoyo reflexivo y evaluar por separado la continuidad de uso y la percepción de utilidad.
+
 Actualmente, las alternativas suelen concentrarse en funciones separadas: diarios digitales para registrar el estado de ánimo, asistentes conversacionales que ofrecen acompañamiento general y plataformas de terapia que conectan directamente con especialistas. Esta fragmentación deja una oportunidad para integrar, dentro de una experiencia gradual y privada, el registro emocional y el acceso voluntario a psicólogos verificados.
 
 **Problemática:**
