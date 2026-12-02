@@ -3,9 +3,9 @@
 Usage (from the repository root):
     python scripts/build_report.py
 
-Output: docs/SafeDiary-Report.md (ignored by git). It is written inside docs/
-so every relative image path (../assets/..., img.png) keeps working. Open it
-in VS Code and use "Markdown PDF: Export (pdf)" to get the PDF.
+The merged report is written to the TB1, AV2 and TB2 Markdown files in docs/.
+Keeping them inside docs/ preserves relative image paths. Open the Markdown file
+for the required milestone in VS Code and export it with Markdown PDF.
 """
 
 import re
@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 OUTPUT_TB1 = DOCS / "upc-pre-202620-1acc0238-4948-mindcluster-report-tb1.md"
 OUTPUT_AV2 = DOCS / "upc-pre-202620-1acc0238-4948-mindcluster-report-av2.md"
+OUTPUT_TB2 = DOCS / "upc-pre-202620-1acc0238-4948-mindcluster-report-tb2.md"
 
 # Chapters are numbered (00-cover.md, 10-chap-1.md, ...): file name order is report order.
 CHAPTER_PATTERN = re.compile(r"^\d{2}-.+\.md$")
@@ -74,9 +75,9 @@ def main():
             text = add_section_breaks(text, SECTION_BREAKS[f.name])
         parts.append(text)
     full_content = PAGE_BREAK.join(parts) + "\n"
-    OUTPUT_TB1.write_text(full_content, encoding="utf-8")
-    OUTPUT_AV2.write_text(full_content, encoding="utf-8")
-    print(f"Merged {len(files)} files into {OUTPUT_AV2.relative_to(ROOT)} and {OUTPUT_TB1.relative_to(ROOT)}:")
+    for output in (OUTPUT_TB1, OUTPUT_AV2, OUTPUT_TB2):
+        output.write_text(full_content, encoding="utf-8")
+        print(f"Merged {len(files)} chapters into {output.relative_to(ROOT)}:")
     for f in files:
         print(f"  - {f.name}")
 
