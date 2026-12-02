@@ -132,7 +132,7 @@ Los assumptions representan las creencias del equipo sobre el negocio, los usuar
 
 1. Creemos que nuestro usuario principal es una persona que experimenta malestar emocional cotidiano (estrés, ansiedad, tristeza) y busca un espacio seguro para expresarse, sin necesariamente estar en tratamiento psicológico.
 2. Creemos que nuestro segundo usuario clave es un profesional de salud mental (psicólogo o psiquiatra) que busca herramientas digitales para complementar y mejorar la eficacia de su práctica clínica.
-3. Creemos que los usuarios del segmento principal suelen desahogarse con herramientas no especializadas (notas del celular, redes sociales, chats de IA genéricos como ChatGPT) por falta de una alternativa diseñada específicamente para este propósito.
+3. Creemos que los usuarios del segmento principal suelen desahogarse con herramientas no especializadas (notas del celular, redes sociales, asistentes conversacionales de uso general) por falta de una alternativa diseñada específicamente para este propósito.
 4. Creemos que los usuarios enfrentan barreras emocionales, económicas o de tiempo para acceder a un profesional de salud mental, y que una transición gradual dentro de un entorno familiar reduce estas barreras.
 
 **User Outcome and Benefit Assumptions:**
