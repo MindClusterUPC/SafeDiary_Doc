@@ -696,15 +696,15 @@ El Sprint 3 corresponde al **Release Review (TB2)**. El corte de evidencia del 2
 | Campo | Valor |
 |---|---|
 | Sprint | Sprint 3 – Release Review (TB2) |
-| Fecha de la reunión | 29/11/2026 |
-| Hora | 18:00 (hora referencial, UTC−5) |
-| Ubicación | Sin registro disponible. |
-| Preparación | Andrés Torres figura como responsable de Sprint Planning 3 y del tablero en el reparto del equipo. |
-| Asistentes | La asistencia a la reunión está pendiente de confirmación. El reparto identifica a Kamil Diaz, Andrés Torres, Marcelo Cuadros, Juan Wang y Santiago Vargas. |
-| Sprint 2 Review Summary | El Sprint 2 cerró 43 de 62 SP. Integró diario, directorio, coordinación y rutinas, e incorporó SafeDiary Clinical. Quedaron parciales el registro de ánimo, Diarito por voz y el checkout móvil. El desbloqueo biométrico pasó al Sprint 3. |
-| Sprint 2 Retrospective Summary | El acta de retrospectiva está pendiente de incorporar. Los resultados del Sprint 2 muestran que la simulación local permitió probar la coordinación de citas. Para el release se propone conservar esa prueba y verificar también Stripe Sandbox, Render y ambas apps en teléfonos físicos. |
-| Sprint Goal | **Nuestro foco es** que el paciente pueda pasar de la coordinación a una atención remota completada, con acceso al contexto emocional bajo su control. **Creemos que esto permitirá** al paciente reservar, pagar y atenderse con claridad, y al psicólogo gestionar la cita y cerrarla desde su app. **Lo confirmaremos cuando** una pareja de usuarios de prueba complete el recorrido con los APK finales en dos teléfonos y el equipo registre los resultados del rechazo o reintento de pago, del acceso fuera de horario y de la revocación del consentimiento. |
-| Sprint 3 Velocity | Sin estimación de capacidad registrada para el Sprint 3. La referencia observada del Sprint 2 es de 43 SP. |
+| Fecha de la reunión | 28/11/2026 |
+| Hora | 18:00 |
+| Ubicación | Virtual - Discord |
+| Preparado por | Andrés Torres |
+| Asistentes | Marcelo Cuadros, Andrés Torres, Juan Wang, Santiago Vargas, Kamil Diaz |
+| Sprint 2 Review Summary | El Sprint 2 cerró 43 de 62 SP. Integró diario, directorio, coordinación y rutinas en Android, e incorporó **SafeDiary Clinical** en Flutter para psicólogos. Quedaron parciales el registro de ánimo, Diarito por voz y el checkout móvil. El desbloqueo biométrico pasó al Sprint 3. |
+| Sprint 2 Retrospective Summary | Los resultados del Sprint 2 mostraron que la simulación local permitió probar la coordinación de citas y validar rápidamente la arquitectura modular tanto en Android como en **Flutter**. Para el Sprint 3 se acordó mantener las pruebas automatizadas por contexto, pulir el flujo clínico en Flutter (propuestas por minuto, disponibilidad y contexto autorizado) y verificar de extremo a extremo Stripe Sandbox, Render y ambas aplicaciones en teléfonos físicos. |
+| Sprint Goal | **Nuestro foco es** consolidar la atención remota completa entre la aplicación Android del paciente y **SafeDiary Clinical en Flutter**, incorporando voz en vivo en Diarito, checkout con Stripe y acceso al contexto emocional bajo control del paciente. **Creemos que esto permitirá** al paciente reservar, pagar y atenderse con claridad, y al psicólogo gestionar su disponibilidad, propuestas, citas y cierre de sesión desde Flutter. **Lo confirmaremos cuando** una pareja de usuarios de prueba complete el recorrido con los APK finales en dos teléfonos y el equipo registre los resultados del rechazo o reintento de pago, del acceso fuera de horario y de la revocación del consentimiento. |
+| Sprint 3 Velocity | **96 SP** (20 de 20 tareas del Sprint Backlog 3 completadas en Done; referencia observada del Sprint 2: 43 SP). |
 | Sum of Story Points | **96 SP** en las 22 historias y tareas técnicas vinculadas al tablero. Se usan los valores completos del Product Backlog para la trazabilidad. Las historias retomadas conservan su estimación original. |
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
@@ -898,7 +898,7 @@ Las entrevistas de validación buscan confirmar que el recorrido principal de Sa
 | Aspecto | Paciente | Psicólogo |
 |---|---|---|
 | Perfil | Persona de 18 a 35 años que ha buscado o considera buscar apoyo psicológico | Psicólogo colegiado con práctica privada o en línea |
-| Cantidad | 3 entrevistas | 2 entrevistas |
+| Cantidad | 3 entrevistas | 3 entrevistas |
 | Duración | 20 a 30 minutos | 20 a 30 minutos |
 | Modalidad | Virtual (Meet o Teams), grabada con consentimiento | Virtual (Meet o Teams), grabada con consentimiento |
 
@@ -926,18 +926,7 @@ Las entrevistas de validación buscan confirmar que el recorrido principal de Sa
 
 ### 4.3.2. Registro de Entrevistas
 
-Cada entrevista se registra con la siguiente ficha. Las entrevistas se realizan durante el Sprint 3 y sus fichas se completan con la grabación y los resultados.
-
-| Campo | Valor |
-|---|---|
-| Entrevistado | Nombre y apellido |
-| Segmento | Paciente o psicólogo |
-| Edad / Distrito | |
-| Fecha y duración | |
-| Entrevistador | |
-| Enlace a la grabación | |
-| Tareas completadas sin ayuda | |
-| Principales hallazgos | |
+Cada entrevista se registra con su ficha de perfil, enlace a la grabación, desempeño en las tareas y principales hallazgos.
 
 | Campo | Valor |
 |---|---|
@@ -960,6 +949,19 @@ Cada entrevista se registra con la siguiente ficha. Las entrevistas se realizan 
 | Enlace a la grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQD6mGtFEBafTaZT7Q5ZX12EAbvGxgIXGwXhcFjE-6b_M28?e=dMU3CO|
 | Tareas completadas sin ayuda |No se muestra interacción con la aplicación, el entrevistado responde preguntas sobre su experiencia previa con ella. |
 | Principales hallazgos | Tuvo confusión inicial con las opciones de la app y sugirió un pequeño tutorial. Cree que se necesita una confirmación de que la información otorgada a la IA no esta siendo usada para alimentarla y se mantiene en privado. Le gustaría un modo oscuro |
+
+![Captura de la entrevista de validación al paciente Piero Taype](../assets/images/chap4/validacion-paciente-piero.png)
+
+| Campo | Valor |
+|---|---|
+| Entrevistado | Piero Mario Taype Orihuela |
+| Segmento | Paciente |
+| Edad / Distrito | 21 años, San Miguel |
+| Fecha y duración | 03/12/2026 / 03:38 |
+| Entrevistador | Marcelo Cuadros |
+| Enlace a la grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202422890_upc_edu_pe/IQCew5JRKRxMQaIU0JvY2hw1AdVo6QViL3gKrsFDxaaDLzo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=RpUh8q |
+| Tareas completadas sin ayuda | Completó las tareas del recorrido sin bloqueos ni necesidad de asistencia; encontró muy intuitivo el uso de Diarito, aunque percibió fricción al salir de la aplicación para la reunión de la cita. |
+| Principales hallazgos | Lo más fácil e intuitivo fue conversar con el chat de Diarito. Lo más difícil o molesto fue la gestión de la cita con el psicólogo por depender de una interfaz externa de reuniones, lo que sintió desconectado del chat y del resto de la aplicación. Asumió que sus notas y conversaciones eran privadas por pertenecer a su cuenta, pero señaló que faltan señales visuales o avisos dentro de la app que transmitan seguridad y privacidad. Indicó que usaría la app con frecuencia moderada y propósitos diferenciados: el diario como bloc de notas rápido durante la sesión con su psicólogo, y Diarito entre sesiones para desahogarse y ordenar ideas cuando el especialista no está disponible. Sugirió una interfaz más sobria y simple que transmita mayor calma, e integrar un sistema de videollamada dentro de la propia aplicación. |
 
 ![Captura de la entrevista de validación al psicólogo Josué Castro](../assets/images/chap4/validacion-psicologo-josue.png)
 
@@ -1001,11 +1003,12 @@ Los hallazgos observados durante las sesiones de validación fueron analizados y
 |:---:|---|---|:---:|---|
 | 1 | **Falta de claridad conceptual en el módulo de Rutinas:** Al usuario le resultó difícil comprender el propósito clínico y el funcionamiento de las actividades de bienestar, requiriendo explicación guiada para entender cuándo y cómo completarlas (Hallazgo de José Asto). | Arquitectura de Información: Claridad en el etiquetado y modelo conceptual / Usabilidad: Reconocimiento antes que recuerdo | 2 (Menor) | Añadir descripciones breves introductorias, tarjetas explicativas de beneficios y etiquetas de acción claras (ej. "Técnica de respiración de 3 min", "Pausa de gratitud") antes de iniciar cada ejercicio. |
 | 2 | **Confusión inicial y ausencia de recorrido de inducción (Onboarding):** Ante la variedad de opciones en la pantalla inicial y la barra de navegación, el usuario experimentó desorientación inicial sobre qué acción tomar en su primer ingreso (Hallazgo de Gabriel Ramirez). | Usabilidad: Ayuda y documentación (Nielsen #10) / Diseño Inclusivo: Prevención de la sobrecarga cognitiva | 2 (Menor) | Implementar un tutorial breve de bienvenida (*onboarding tour* o tooltips de 3 pasos) que oriente al usuario en sus primeras acciones clave: check-in emocional, redacción en diario y chat con Diarito. |
-| 3 | **Incertidumbre sobre el uso de datos personales por el asistente de IA:** El usuario expresó preocupación por no tener certeza visible de que sus vivencias y conversaciones privadas con Diarito no sean utilizadas para entrenar modelos externos de inteligencia artificial (Hallazgo de Gabriel Ramirez). | Usabilidad: Visibilidad del estado del sistema (Nielsen #1) / Diseño Inclusivo: Generación de confianza y seguridad psicológica | 3 (Mayor) | Incorporar una insignia o aviso destacado de privacidad cifrada en la cabecera de Diarito ("Conversación privada y protegida: tus datos no entrenan modelos de IA") con acceso directo a la política de consentimiento. |
+| 3 | **Incertidumbre y falta de señales visuales de privacidad en diario e IA:** Los usuarios expresaron que no hay certeza ni indicadores visuales claros dentro de la interfaz que transmitan seguridad o confirmen que sus notas y conversaciones con Diarito se mantienen privadas y no entrenan modelos externos de IA (Hallazgos de Gabriel Ramirez y Piero Taype). | Usabilidad: Visibilidad del estado del sistema (Nielsen #1) / Diseño Inclusivo: Generación de confianza y seguridad psicológica | 3 (Mayor) | Incorporar una insignia o aviso destacado de privacidad cifrada en la cabecera de Diarito y del diario ("Conversación privada y protegida: tus datos no entrenan modelos de IA") con acceso directo a la política de consentimiento. |
 | 4 | **Falta de soporte para tema oscuro (Dark Mode):** La interfaz actual solo ofrece una paleta clara (*Serene Sanctuary*), generando incomodidad visual en usuarios que acceden en horarios nocturnos para registrar emociones o insomnio (Hallazgo de Gabriel Ramirez). | Diseño Inclusivo: Ofrecer elección y flexibilidad / Usabilidad: Flexibilidad y eficiencia de uso (Nielsen #7) | 2 (Menor) | Implementar un selector de tema (Claro / Oscuro / Automático del sistema) en la configuración de la app, adaptando los colores de fondo y texto para reducir la fatiga visual nocturna. |
-| 5 | **Desconexión en el acceso a la atención psicológica virtual:** El usuario esperaba poder iniciar o integrarse a la videollamada con su especialista directamente dentro de la aplicación móvil sin depender de herramientas externas (Hallazgo de José Asto). | Usabilidad: Correspondencia entre el sistema y el mundo real (Nielsen #2) / Arquitectura de Información: Continuidad del flujo de servicio | 2 (Menor) | Incorporar un botón de acceso directo ("Entrar a sala segura") en la tarjeta de cita confirmada que enlace a una sala privada embebida con token temporal, unificando la experiencia en la misma app. |
+| 5 | **Desconexión en el acceso a la atención psicológica virtual:** Los usuarios percibieron fricción al tener que salir del chat y pasar a una plataforma externa para la videollamada, esperando una sesión integrada dentro de la propia aplicación (Hallazgos de José Asto y Piero Taype). | Usabilidad: Correspondencia entre el sistema y el mundo real (Nielsen #2) / Arquitectura de Información: Continuidad del flujo de servicio | 2 (Menor) | Incorporar un botón de acceso directo ("Entrar a sala segura") en la tarjeta de cita confirmada que enlace a una sala privada embebida con token temporal, unificando la experiencia en la misma app. |
 | 6 | **Textos demasiado pequeños en el calendario de disponibilidad:** En SafeDiary Clinical, los días y horarios del calendario resultaron difíciles de leer para el psicólogo al configurar su disponibilidad (Hallazgo de Josué Castro). | Usabilidad: Diseño estético y minimalista (Nielsen #8) / Diseño Inclusivo: Legibilidad y tamaño de texto | 2 (Menor) | Aumentar el tamaño de la tipografía y de las zonas táctiles del calendario, respetar el escalado de fuente del sistema y destacar el día seleccionado. |
 | 7 | **Falta de guía sobre el ciclo de la cita en la app profesional:** El psicólogo no encontró orientación sobre dónde gestionar las citas, cuándo se confirman, cuándo se recibe el pago y cuándo se habilita el acceso a la sesión; sugirió un tutorial tanto para psicólogos como para pacientes (Hallazgo de Josué Castro). | Usabilidad: Visibilidad del estado del sistema (Nielsen #1) y Ayuda y documentación (Nielsen #10) | 3 (Mayor) | Incorporar un onboarding inicial en SafeDiary Clinical y mostrar en el detalle de cada cita una línea de tiempo con sus estados (propuesta, aceptada, pagada, confirmada, sesión disponible) y el siguiente paso esperado. |
+| 8 | **Densidad visual mejorable para transmitir calma:** El usuario sugirió una interfaz más sobria y simple para reducir estímulos visuales y reforzar una sensación de tranquilidad durante el uso cotidiano (Hallazgo de Piero Taype). | Usabilidad: Diseño estético y minimalista (Nielsen #8) / Diseño Inclusivo: Reducción de carga cognitiva | 1 (Superficial) | Simplificar elementos secundarios en las vistas principales, aumentar el espacio en blanco y priorizar una jerarquía visual serena y sobria. |
 
 Como aspecto positivo, Josué Castro valoró la verificación de credenciales de los psicólogos y la derivación inmediata a la línea 113 cuando Diarito detecta una crisis, que era su principal preocupación sobre la plataforma.
 
