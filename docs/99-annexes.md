@@ -42,6 +42,7 @@
 | Entrega | Enlace de exposición |
 | :--- | :--- |
 | TB1 | [Ver exposición del TB1](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202318609_upc_edu_pe/IgA9Kr43jQZbSqsL_bUw4B6xAVTRg0CjEqzkYlzAw4N6f7k?e=qFZmFR) |
+| TB2 | [Ver exposición del TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202422890_upc_edu_pe/IQDLj0BGfZaaSJ9IFp7YwOPTAXaed_Y2AhBJdEhGItCfM80?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bMrFEP) |
 
 ## Anexo E. Evidencias del Release Review (TB2)
 
@@ -54,5 +55,3 @@
 | Ejecución de SafeDiary Android | [Diarito chat y barra de voz](../assets/images/chap4/sprint-3/android-diarito-chat.png) · [Modo voz en vivo](../assets/images/chap4/sprint-3/android-diarito-voz.png) · [Editor del diario](../assets/images/chap4/sprint-3/android-diario-editor.png) · [Controles de memoria](../assets/images/chap4/sprint-3/android-ajustes-memoria.png) |
 | Validación con usuarios | [Entrevistas y evaluación heurística](40-chap-4.md#43-validation-interviews). Las grabaciones identificadas en el informe figuran en el Anexo C. |
 | Videos publicados en la landing | [About-the-Product](https://mindclusterupc.github.io/SafeDiary_Landing_Page/#about-product) · [About-the-Team](https://mindclusterupc.github.io/SafeDiary_Landing_Page/#about-team) |
-
-El enlace privado a la exposición del TB2 queda por incorporar en el Anexo D.
