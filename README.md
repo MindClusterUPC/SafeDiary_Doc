@@ -128,6 +128,8 @@ Haga clic en cualquiera de las secciones para navegar directamente al contenido 
     - [4.2.2. Sprint 2 y aplicación profesional Flutter](docs/40-chap-4.md#422-sprint-2)
     - [4.2.3. Sprint 3](docs/40-chap-4.md#423-sprint-3)
   - [4.3. Validation Interviews](docs/40-chap-4.md#43-validation-interviews)
+  - [4.4. Video About-the-Product](docs/40-chap-4.md#44-video-about-the-product)
+  - [4.5. Video About-the-Team](docs/40-chap-4.md#45-video-about-the-team)
 
 ---
 
