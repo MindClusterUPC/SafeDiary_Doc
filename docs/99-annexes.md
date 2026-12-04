@@ -16,7 +16,7 @@
 | :--- | :--- |
 | Landing Page | https://mindclusterupc.github.io/SafeDiary_Landing_Page/ |
 | Página de descargas (Landing) | https://mindclusterupc.github.io/SafeDiary_Landing_Page/downloads/ |
-| SafeDiary Android v0.4.0 (APK directo) | https://github.com/MindClusterUPC/SafeDiary-Android/releases/download/v0.4.0/safediary-patient-v0.4.0.apk |
+| SafeDiary Android v1.0.0 (APK directo) | https://github.com/MindClusterUPC/SafeDiary-Android/releases/download/v1.0.0/safediary-patient-v1.0.0.apk |
 | SafeDiary Clinical v1.0.0 (APK directo) | https://github.com/MindClusterUPC/SafeDiary_Flutter/releases/download/v1.0.0/safediary-clinical-v1.0.0.apk |
 | SafeDiary Android v0.4.0 (Firebase App Distribution) | https://appdistribution.firebase.google.com/testerapps/1:881594807247:android:bf2c2c9ba38c9067bfd8ba/releases/3varumnhlm6ko |
 | SafeDiary Clinical v1.0.0 (Firebase App Distribution) | https://appdistribution.firebase.google.com/testerapps/1:881594807247:android:1bc546f68a73d18dbfd8ba/releases/0gf2v30ma99m0 |
