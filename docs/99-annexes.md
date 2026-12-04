@@ -15,6 +15,9 @@
 | Recurso | URL |
 | :--- | :--- |
 | Landing Page | https://mindclusterupc.github.io/SafeDiary_Landing_Page/ |
+| Página de descargas (Landing) | https://mindclusterupc.github.io/SafeDiary_Landing_Page/downloads/ |
+| SafeDiary Android v0.4.0 (Firebase App Distribution) | https://appdistribution.firebase.google.com/testerapps/1:881594807247:android:bf2c2c9ba38c9067bfd8ba/releases/3varumnhlm6ko |
+| SafeDiary Clinical v1.0.0 (Firebase App Distribution) | https://appdistribution.firebase.google.com/testerapps/1:881594807247:android:1bc546f68a73d18dbfd8ba/releases/0gf2v30ma99m0 |
 | Backend (Swagger UI) | https://safediary-platform.onrender.com/swagger-ui/index.html |
 | Product Backlog (Trello) | https://trello.com/b/Q2UsNz3t/product-backlog |
 | Sprint Backlog 1 (Trello) | https://trello.com/b/UgUM8rrn/sprint-backlog-1 |
