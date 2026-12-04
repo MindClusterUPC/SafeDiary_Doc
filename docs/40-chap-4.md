@@ -867,7 +867,7 @@ El contrato se revisó en los controladores del backend. Para las solicitudes au
 | Componente | Versión o referencia | Evidencia y estado |
 |---|---|---|
 | Landing Page | `main`, [`4a55c73`](https://github.com/MindClusterUPC/SafeDiary_Landing_Page/commit/4a55c73) | [GitHub Pages](https://mindclusterupc.github.io/SafeDiary_Landing_Page/) y los dos MP4 respondieron HTTP 200 en la revisión. |
-| Backend | [`v0.5.0`](https://github.com/MindClusterUPC/safediary-platform/tree/v0.5.0) | Etiqueta comprobada en Git. La consulta pública a Render y OpenAPI del 02/12 agotó el tiempo de espera. El cierre de la revisión figura en `T3-09`. |
+| Backend | [`v0.5.0`](https://github.com/MindClusterUPC/safediary-platform/tree/v0.5.0) | Etiqueta comprobada en Git y desplegada en [Render](https://safediary-platform.onrender.com/swagger-ui/index.html) con PostgreSQL en Neon (`safediary_db`). El cierre de la revisión figura en `T3-09`. |
 | SafeDiary Android | [`v0.4.0`](https://github.com/MindClusterUPC/SafeDiary-Android/tree/v0.4.0) | Etiqueta comprobada en Git y APK `0.4.0 (5)` publicado en [Firebase App Distribution](https://appdistribution.firebase.google.com/testerapps/1:881594807247:android:bf2c2c9ba38c9067bfd8ba/releases/3varumnhlm6ko) (enlazado también en `/downloads` de la landing). |
 | SafeDiary Clinical | [`v1.0.0`](https://github.com/MindClusterUPC/SafeDiary_Flutter/tree/v1.0.0) | Etiqueta comprobada en Git y APK `1.0.0 (1)` publicado en [Firebase App Distribution](https://appdistribution.firebase.google.com/testerapps/1:881594807247:android:1bc546f68a73d18dbfd8ba/releases/0gf2v30ma99m0) (enlazado también en `/downloads` de la landing). |
 
