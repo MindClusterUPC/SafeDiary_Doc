@@ -834,7 +834,16 @@ La ejecución local de SafeDiary Clinical muestra el selector de hora de la prop
 <img src="../assets/images/chap4/sprint-3/clinical-cita-futura.png" width="240" alt="Cita de prueba futura con entrada a videollamada y cierre deshabilitados">
 </p>
 
-La tarjeta `T3-12` registra el cierre de la tarea de videollamada en dos teléfonos. Las imágenes de esta sección muestran el selector de horario y la restricción de entrada para una cita futura.
+La tarjeta `T3-12` registra el cierre de la tarea de videollamada en dos teléfonos. Las imágenes anteriores muestran el selector de horario y la restricción de entrada para una cita futura.
+
+En la aplicación Android del paciente (`SafeDiary-Android` `v0.4.0`), la ejecución del Sprint 3 evidencia la barra dual de entrada en Diarito (dictado por voz y acceso al modo de voz fluido), la sesión activa de conversación por voz en vivo, el editor del diario con guardado automático sin duplicados y los controles de memoria entre sesiones en Ajustes.
+
+<p>
+<img src="../assets/images/chap4/sprint-3/android-diarito-chat.png" width="180" alt="Conversación con Diarito mostrando la barra dual de dictado y voz en vivo">
+<img src="../assets/images/chap4/sprint-3/android-diarito-voz.png" width="180" alt="Modo de conversación por voz en vivo de Diarito">
+<img src="../assets/images/chap4/sprint-3/android-diario-editor.png" width="180" alt="Editor del diario emocional con nota registrada y barra de formato">
+<img src="../assets/images/chap4/sprint-3/android-ajustes-memoria.png" width="180" alt="Ajustes de memoria entre chats de Diarito con resumen observado y recuerdos">
+</p>
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -872,7 +881,7 @@ El reparto concentra la revisión del recorrido clínico en Kamil y Andrés y as
 | Andrés Torres | Integración de reserva y confirmación del checkout entre app y API. Planificación y agenda en el reparto. | [`f5e97c2`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/f5e97c2) y [`c85fdbe`](https://github.com/MindClusterUPC/safediary-platform/commit/c85fdbe). |
 | Marcelo Cuadros | Métodos de pago, ajustes de checkout y suscripción. Validación de Stripe Connect y coordinación de la exposición según el reparto. | [`a677f2a`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/a677f2a), [`2f93ee9`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/2f93ee9) y [`9bf257b`](https://github.com/MindClusterUPC/safediary-platform/commit/9bf257b). |
 | Juan Wang | Voz de Diarito, corrección del diario, memoria, acceso clínico autorizado y preparación de versiones. | [`599e604`](https://github.com/MindClusterUPC/SafeDiary-Android/commit/599e604), [`3c41421`](https://github.com/MindClusterUPC/safediary-platform/commit/3c41421) y [`608f682`](https://github.com/MindClusterUPC/SafeDiary_Flutter/commit/608f682). |
-| Santiago Vargas | Registro de ánimo, rutinas, calendario y cierre del proceso de validación según el reparto. | La sección 4.3 registra tres entrevistas de la entrega anterior. El cierre de las tareas de ánimo y validación se registra en `T3-01` y `T3-08`. |
+| Santiago Vargas | Registro de ánimo, rutinas, calendario, entrevistas de validación y evaluación heurística del Sprint 3. | [`5a54990`](https://github.com/MindClusterUPC/SafeDiary_Flutter/commit/5a54990), [`2209a2f`](https://github.com/MindClusterUPC/SafeDiary_Flutter/commit/2209a2f) en Flutter; [`4ac3a76`](https://github.com/MindClusterUPC/SafeDiary_Doc/commit/4ac3a76), [`10246d5`](https://github.com/MindClusterUPC/SafeDiary_Doc/commit/10246d5) en validación (sección 4.3). |
 
 La vista mensual de [GitHub Pulse de SafeDiary-Android](https://github.com/MindClusterUPC/SafeDiary-Android/pulse) abarca del 2 de noviembre al 2 de diciembre de 2026. Registra **50 commits sin fusiones de cinco autores** y **cinco pull requests integrados**. El intervalo mensual incluye trabajo anterior al Sprint 3 y sirve como contexto. Los aportes del sprint se sustentan con los commits de la tabla.
 

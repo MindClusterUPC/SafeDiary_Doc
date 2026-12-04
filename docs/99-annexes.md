@@ -46,6 +46,7 @@
 | Colaboración en GitHub | [Pulse de Android](../assets/images/chap4/sprint-3/github-pulse-android.jpg) · [Pulse de Flutter](../assets/images/chap4/sprint-3/github-pulse-flutter.png) |
 | Versiones del release | [Android v0.4.0](https://github.com/MindClusterUPC/SafeDiary-Android/tree/v0.4.0) · [SafeDiary Clinical v1.0.0](https://github.com/MindClusterUPC/SafeDiary_Flutter/tree/v1.0.0) · [Backend v0.5.0](https://github.com/MindClusterUPC/safediary-platform/tree/v0.5.0) |
 | Ejecución de SafeDiary Clinical | [Selector de hora](../assets/images/chap4/sprint-3/clinical-propuesta.png) · [Detalle de cita futura](../assets/images/chap4/sprint-3/clinical-cita-futura.png) |
+| Ejecución de SafeDiary Android | [Diarito chat y barra de voz](../assets/images/chap4/sprint-3/android-diarito-chat.png) · [Modo voz en vivo](../assets/images/chap4/sprint-3/android-diarito-voz.png) · [Editor del diario](../assets/images/chap4/sprint-3/android-diario-editor.png) · [Controles de memoria](../assets/images/chap4/sprint-3/android-ajustes-memoria.png) |
 | Validación con usuarios | [Entrevistas y evaluación heurística](40-chap-4.md#43-validation-interviews). Las grabaciones identificadas en el informe figuran en el Anexo C. |
 | Videos publicados en la landing | [About-the-Product](https://mindclusterupc.github.io/SafeDiary_Landing_Page/#about-product) · [About-the-Team](https://mindclusterupc.github.io/SafeDiary_Landing_Page/#about-team) |
 
