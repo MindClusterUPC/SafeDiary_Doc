@@ -267,7 +267,7 @@ Finalmente, el segmento define con claridad las condiciones éticas, funcionales
 
 **Segundo Segmento Objetivo (Psicólogos Profesionales)**
 *Figura 2: User Persona 2 (Dra. Laura Gómez)*
-![User Persona 2: Dra. Laura Gómez](../assets/images/chap2/Dra.%20Laura%20Gómez_UserPersona.png)
+<img src="../assets/images/chap2/Dra. Laura Gómez_UserPersona.png" alt="User Persona 2: Dra. Laura Gómez">
 
 
 ### 2.3.2. User Task Matrix

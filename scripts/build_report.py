@@ -57,8 +57,8 @@ def add_section_breaks(text, levels):
 
 
 # Heading levels that start a new page in each file; files not listed only break between files.
+# 00-cover.md uses explicit manual <div style="page-break-after: always;"></div> breaks.
 SECTION_BREAKS = {
-    "00-cover.md": {1},
     "10-chap-1.md": {2},
     "20-chap-2.md": {2},
     "30-chap-3.md": {2, 3},
