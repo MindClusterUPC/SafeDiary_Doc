@@ -976,6 +976,20 @@ Cada entrevista se registra con su ficha de perfil, enlace a la grabación, dese
 | Tareas completadas sin ayuda | El entrevistado no tenía la aplicación instalada; el entrevistador la manejó y le mostró el flujo profesional completo: registro, perfil profesional, envío de credenciales a verificación, publicación de la ficha, configuración de disponibilidad, chat de coordinación, propuesta de horario y cita confirmada con enlace de videollamada. El entrevistado observó, hizo preguntas y respondió las preguntas de validación. |
 | Principales hallazgos | Valoró que los psicólogos pasen por una verificación de credenciales (colegiatura, especialidad y documento) antes de publicar su ficha. Lo más difícil fue el calendario de disponibilidad, cuyos textos le parecieron muy pequeños. Echó en falta una guía o tutorial, tanto en la app de pacientes como en la de psicólogos, que explique dónde reservar una cita, cuándo se confirma, cuándo se recibe el pago y cuándo se habilita el acceso a la sesión. Su mayor preocupación era cómo se atienden los casos de riesgo, como tendencias suicidas; al ver que Diarito detecta la crisis y ofrece llamar de inmediato a la línea 113, consideró que el tema estaba bien resuelto. En general, describió la aplicación como interesante y novedosa. |
 
+![Captura de la entrevista de validación al psicólogo Mateo Loechle](../assets/images/chap4/validacion-psicologo-mateo.png)
+
+| Campo | Valor |
+|---|---|
+| Entrevistado | Mateo Italo Loechle Arias |
+| Segmento | Psicólogo |
+| Edad / Distrito | 23 años, Lince |
+| Fecha y duración | 03/12/2026 / 5:31 |
+| Entrevistador | Andrés Torres |
+| Enlace a la grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312557_upc_edu_pe/IQA4a2pGl_YARYM9LdiObQ_GAeTrvpqHVJKbcyhWYnkCckc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4KB3Wr |
+| Tareas completadas sin ayuda | El entrevistador manejó la aplicación con un perfil de psicólogo de prueba y le mostró el recorrido profesional: perfil (información, monto de la consulta, cuenta verificada y configuración), agenda semanal con configuración de horarios y una sesión completada, lista de pacientes con sus conversaciones y la vista "Perfil IA y diario" (resumen del paciente y sus notas), y la configuración de pagos (monto por sesión, duración y moneda), título profesional e información adicional. El entrevistado observó el recorrido y respondió las preguntas de validación; afirmó haber entendido todo el flujo sin perderse en ningún momento. |
+| Principales hallazgos | Lo más fácil fue llevar el registro de sus pacientes: hoy suele usar WhatsApp, donde los chats de pacientes nuevos se pierden, y valoró que la app separe solicitudes y chats. No encontró nada difícil; describió la aplicación como muy intuitiva y sencilla, y destacó que permite modificar sus horarios rápidamente. Percibió que la privacidad se respeta, ya que cada paciente tiene su propio chat y sus notas separadas. Usaría el diario y Diarito entre sesiones: trabaja con un enfoque cognitivo y suele dejar pequeñas tareas de registro emocional (por ejemplo, anotar cuándo el paciente se siente frustrado o enojado) para llevar esos datos a la consulta. Como mejora, sugirió integrar el registro HIS que se usa en los establecimientos de salud públicos, ya que actualmente no está automatizado ni digitalizado. |
+
+
 ### 4.3.3. Evaluaciones según heurísticas
 
 #### Tareas Evaluadas:
