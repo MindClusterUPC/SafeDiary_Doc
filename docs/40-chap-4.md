@@ -941,9 +941,9 @@ Cada entrevista se registra con su ficha de perfil, enlace a la grabación, dese
 |---|---|
 | Entrevistado | José Asto |
 | Segmento | Paciente |
-| Edad / Distrito | 20 años, San Miguel|
-| Fecha y duración |13/11/2026 / 07:57|
-| Entrevistador |Kamil |
+| Edad / Distrito | 20 años, San Miguel |
+| Fecha y duración | 13/11/2026 / 07:57 |
+| Entrevistador | Kamil Diaz |
 | Enlace a la grabación |https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCw3-vVH8CMSrNBGjcoUU_oAUPiDtfk1T7GePS3m02U2qc?e=hbKSPv&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
 | Tareas completadas sin ayuda | El entrevistador navegó y explicó la aplicación; el entrevistado solo respondió preguntas.|
 | Principales hallazgos |Lo más fácil fue el apartado de "notas". Lo más difícil fue entender completamente la funcionalidad de "rutinas". Sugirió agregar videollamadas con psicólogos directamente en la aplicación. Considera útil la IA "diarito" como recordatorio y complemento a la terapia. |
@@ -953,11 +953,11 @@ Cada entrevista se registra con su ficha de perfil, enlace a la grabación, dese
 | Entrevistado | Gabriel Ramirez Gutierrez |
 | Segmento | Paciente |
 | Edad / Distrito | 19 años, Puente Piedra |
-| Fecha y duración | 12/11/2026 / 05:39|
-| Entrevistador | Santiago |
+| Fecha y duración | 12/11/2026 / 05:39 |
+| Entrevistador | Santiago Vargas |
 | Enlace a la grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQD6mGtFEBafTaZT7Q5ZX12EAbvGxgIXGwXhcFjE-6b_M28?e=dMU3CO|
 | Tareas completadas sin ayuda |No se muestra interacción con la aplicación, el entrevistado responde preguntas sobre su experiencia previa con ella. |
-| Principales hallazgos | Tuvo confusión inicial con las opciones de la app y sugirió un pequeño tutorial. Cree que se necesita una confirmación de que la información otorgada a la IA no esta siendo usada para alimentarla y se mantiene en privado. Le gustaría un modo oscuro |
+| Principales hallazgos | Tuvo confusión inicial con las opciones de la app y sugirió un pequeño tutorial. Cree que se necesita una confirmación de que la información otorgada a la IA no está siendo usada para alimentarla y se mantiene en privado. Le gustaría un modo oscuro. |
 
 ![Captura de la entrevista de validación al paciente Piero Taype](../assets/images/chap4/validacion-paciente-piero.png)
 
@@ -992,7 +992,7 @@ Cada entrevista se registra con su ficha de perfil, enlace a la grabación, dese
 | Entrevistado | Mateo Italo Loechle Arias |
 | Segmento | Psicólogo |
 | Edad / Distrito | 23 años, Lince |
-| Fecha y duración | 03/12/2026 / 5:31 |
+| Fecha y duración | 03/12/2026 / 05:31 |
 | Entrevistador | Andrés Torres |
 | Enlace a la grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312557_upc_edu_pe/IQA4a2pGl_YARYM9LdiObQ_GAeTrvpqHVJKbcyhWYnkCckc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4KB3Wr |
 | Tareas completadas sin ayuda | El entrevistador manejó la aplicación con un perfil de psicólogo de prueba y le mostró el recorrido profesional: perfil (información, monto de la consulta, cuenta verificada y configuración), agenda semanal con configuración de horarios y una sesión completada, lista de pacientes con sus conversaciones y la vista "Perfil IA y diario" (resumen del paciente y sus notas), y la configuración de pagos (monto por sesión, duración y moneda), título profesional e información adicional. El entrevistado observó el recorrido y respondió las preguntas de validación; afirmó haber entendido todo el flujo sin perderse en ningún momento. |
@@ -1005,8 +1005,8 @@ Cada entrevista se registra con su ficha de perfil, enlace a la grabación, dese
 | Entrevistado | Adrián Villaverde |
 | Segmento | Psicólogo |
 | Edad / Distrito | 24 años, Comas |
-| Fecha y duración | 04/12/2026 / 6:33 |
-| Entrevistador | Santiago |
+| Fecha y duración | 04/12/2026 / 06:33 |
+| Entrevistador | Santiago Vargas |
 | Enlace a la grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416706_upc_edu_pe/IQCbRkgxI8h_TZoOzf7uYj17AXV_PlsyV1RGWjMK4ZGgHpM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=foC05u |
 | Tareas completadas sin ayuda | El entrevistador presentó el flujo profesional de SafeDiary Clinical con un perfil de prueba: ficha profesional (tarifa pública, especialidades, verificación y publicación), agenda semanal en hora de Lima con configuración de disponibilidad, gestión de solicitudes y chat de coordinación con propuesta de horarios, detalle de cita (acceso a videollamada externa, cierre operativo y consulta de contexto autorizado) y la vista de pagos con configuración de Stripe Connect. El entrevistado comprendió la navegación general sin mayores dificultades, salvo dudas menores al ubicar el contexto autorizado dentro del detalle de la cita y al entender que una propuesta no bloquea el horario hasta que el paciente acepta y paga. |
 | Principales hallazgos | Lo más fácil fue separar las solicitudes entrantes de los pacientes activos y proponer horarios desde el mismo chat viendo los bloques libres, evitando el desorden de coordinar por WhatsApp o redes sociales. Lo más incómodo fue que la disponibilidad semanal reemplaza toda la configuración anterior en lugar de permitir ediciones puntuales, ver a los pacientes solo como `Paciente #ID` y la falta de historial de ingresos o retiros en la pestaña de pagos. Valoró positivamente las garantías de privacidad, en especial que el diario no se comparta automáticamente y que el resumen solo se consulte con permiso vigente del paciente. Afirmó que usaría el resumen emocional semanalmente antes de cada sesión para trabajar con jóvenes y universitarios. Como mejoras propuso añadir un módulo privado de notas clínicas de evolución, mostrar nombre y contacto de emergencia tras confirmar la cita, habilitar edición parcial de horarios, completar el historial de ingresos/retiros e incorporar a futuro medios de pago locales como Yape o Plin. |
@@ -1059,7 +1059,7 @@ El video *About-the-Product* presenta el problema que resuelve SafeDiary, la pro
 
 ## 4.5. Video About-the-Team
 
-El video *About-the-Team* presenta la experiencia de los involucrados detras de SafeDiary, incluyendo aprendizajes, reflexiones y oportunidades de mejora
+El video *About-the-Team* presenta la experiencia de los involucrados detrás de SafeDiary, incluyendo aprendizajes, reflexiones y oportunidades de mejora.
 
 | Campo | Valor |
 |---|---|
